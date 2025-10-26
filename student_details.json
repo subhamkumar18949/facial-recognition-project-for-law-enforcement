@@ -1,0 +1,14 @@
+{
+  "student1": {
+    "id": "S101",
+    "roll_no": "R101",
+    "email": "student1@example.com",
+    "image_path": "known/student1.jpg"
+  },
+  "student2": {
+    "id": "S102",
+    "roll_no": "R102",
+    "email": "student2@example.com",
+    "image_path": "known/student2.jpg"
+  }
+}

@@ -1,0 +1,10 @@
+aceSafe/
+│
+├── known_faces/           <-- For storing images of criminals
+│   ├── ramesh.jpg
+│   ├── sohan.jpg
+│   └── ...
+│
+├── details.json           <-- Criminal details in JSON format
+├── test_face.py           <-- Main script
+└── facialenv/             <-- Your virtual environment (already created)
